@@ -72,6 +72,28 @@ or provision the database at ECHOLENS_DB_PATH. Without that step only registry
 endpoints return 503; existing health remains operational. Do not refresh a live
 SQLite database while requests are running. No Render settings were changed.
 
+## Cloudflare Workers deployment
+
+The API also runs as a Cloudflare Worker (`worker/index.js`, `wrangler.jsonc`), intended
+to replace the Render service. It serves the same frozen registry, read-only, with
+identical routes, validation errors and JSON bodies. `tests/test_worker_parity.py`
+sends the same requests to FastAPI and to the Worker and requires identical answers.
+
+The Worker reads static files exported from the SQLite registry; nothing is downloaded
+at startup or per request:
+
+```bash
+pip install -r requirements.txt
+python -m scripts.import_gaia            # offline rebuild from data/gaia_dr3.raw.gz
+python -m scripts.export_worker_assets   # writes worker/public/ (gitignored)
+npx wrangler dev                         # local; npx wrangler deploy to publish
+```
+
+Cloudflare Workers Builds settings: build command
+`pip install -r requirements.txt && python -m scripts.import_gaia && python -m scripts.export_worker_assets`,
+deploy command `npx wrangler deploy`, build variable `PYTHON_VERSION=3.12`.
+`ECHOLENS_DB_PATH` is not used by the Worker; swap the registry by rebuilding the assets.
+
 Gaia acknowledgment: data from ESA's Gaia mission, processed by the Gaia Data
 Processing and Analysis Consortium (DPAC). Gaia DR3: Gaia Collaboration,
 Vallenari et al. (2023), A&A 674, A1. Funding provided by national institutions,
