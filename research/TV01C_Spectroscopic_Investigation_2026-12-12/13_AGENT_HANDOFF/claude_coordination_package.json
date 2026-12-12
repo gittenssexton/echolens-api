@@ -1,0 +1,104 @@
+{
+  "package": "TV01-C -> Claude (TV01-B / Sector 110 photometry) coordination package",
+  "generated_utc": "2026-12-12T15:32:02.147181+00:00",
+  "tic_header_verified": {
+    "OBJECT": "TIC 4206066",
+    "TICID": 4206066,
+    "SECTOR": 32,
+    "CAMERA": 1,
+    "CCD": 2,
+    "TICVER": "8.1",
+    "RA_OBJ": 80.8598409616627,
+    "DEC_OBJ": -1.32727827489794,
+    "PMRA": -3.2161,
+    "PMDEC": 70.7022,
+    "TESSMAG": 9.68169975,
+    "TEFF": 4010.0,
+    "LOGG": 4.61407995,
+    "MH": null,
+    "RADIUS": 0.64813298,
+    "PROCVER": "spoc-5.0.20-20201120",
+    "DATE": "2021-01-09",
+    "provenance": "PRIMARY_VERIFIED",
+    "file": "tess2020324010417-s0032-0000000004206066-0200-s_lc.fits",
+    "sha256": "764dad34b3bbd467eef973a1d09f640a97321824e6739ac6a0c69cf40c31b0e7",
+    "md5": "2402fe09805e7329cd29d26e0e5e0660"
+  },
+  "recommended_stellar_model": {
+    "adopt": "TIC v8.1 dwarf solution (R=0.648\u00b10.065, M=0.630\u00b10.081, Teff 4010\u00b1121, logg 4.614\u00b10.114)",
+    "alternative_radius_bracket_rsun": [
+      0.623,
+      0.577,
+      0.64813298
+    ],
+    "reject_for_transit_modeling": "TRES logg 3.5 (R\u22482.3\u20132.9 Rsun) \u2014 inconsistent with Gaia-distance luminosity by ~3 mag"
+  },
+  "logg_tension_sigma": 4.05465948308725,
+  "rv": {
+    "measured": "single TRES value 11.556 km/s (reported, no uncertainty) \u2014 no orbital constraint",
+    "theory_K_table": "06_RADIAL_VELOCITY/rv_semi_amplitude_predictions.csv"
+  },
+  "multiplicity": {
+    "spectroscopic": "no evidence available (no CCF inspected); TRES reported single-star SPC fit",
+    "rotation": [
+      {
+        "signal": "A",
+        "radius_source": "TIC",
+        "v_eq_sync_km_s": 10.3,
+        "deficit_sigma_vs_tres": 4.15
+      },
+      {
+        "signal": "A",
+        "radius_source": "preprint",
+        "v_eq_sync_km_s": 9.9,
+        "deficit_sigma_vs_tres": 3.95
+      },
+      {
+        "signal": "B",
+        "radius_source": "TIC",
+        "v_eq_sync_km_s": 2.95,
+        "deficit_sigma_vs_tres": 0.47
+      },
+      {
+        "signal": "B",
+        "radius_source": "preprint",
+        "v_eq_sync_km_s": 2.83,
+        "deficit_sigma_vs_tres": 0.42
+      }
+    ]
+  },
+  "requests_to_claude": [
+    "Sector 110 orbit-2 FFI B33 (2026-11-23 ~17:47 UTC) depth/duration if obtained",
+    "first SPOC 2-min PDCSAP/TPF/DV for S110 when public (none on MAST S3 as of 2026-12-12)",
+    "PRF-based centroid / source localization and revised contamination ratio",
+    "fitted T14 and ingress shape for A and B (constrains stellar density)"
+  ],
+  "outputs": [
+    "00_AGENT_HANDSHAKE/TV01C_COMMISSION_RECORD.md",
+    "01_SOURCE_REGISTRY/source_registry.json",
+    "02_OBSERVATION_RECORDS/spectroscopic_observation_registry.csv",
+    "03_RAW_SPECTRA/README.md",
+    "04_REDUCED_SPECTRA/SPECTRAL_ANALYSIS_STATUS.md",
+    "05_STELLAR_PARAMETERS/LOGG_DISCREPANCY_REPORT.md",
+    "05_STELLAR_PARAMETERS/logg_discrepancy_tests.json",
+    "05_STELLAR_PARAMETERS/radius_scenarios.csv",
+    "05_STELLAR_PARAMETERS/stellar_parameter_inventory.csv",
+    "06_RADIAL_VELOCITY/RV_REPORT.md",
+    "06_RADIAL_VELOCITY/ephemeris_phases.json",
+    "06_RADIAL_VELOCITY/rv_ledger.csv",
+    "06_RADIAL_VELOCITY/rv_semi_amplitude_predictions.csv",
+    "07_STELLAR_COMPANIONS/COMPANION_ASSESSMENT.md",
+    "07_STELLAR_COMPANIONS/rotation_synchronization_test.json",
+    "08_ANALYSIS_CODE/requirements-tv01c.lock.txt",
+    "08_ANALYSIS_CODE/tv01c_analysis.py",
+    "09_FIGURES/fig1_teff_logg_locus.png",
+    "09_FIGURES/fig2_rv_semi_amplitude.png",
+    "10_NIGHTSIDE_REASSESSMENT/NIGHTSIDE_REASSESSMENT.md",
+    "10_NIGHTSIDE_REASSESSMENT/irradiation_reassessment.json",
+    "11_PROTOCOL_COMPARISON/TV01B_PRESERVATION_AND_MONITORING.md",
+    "12_SCIENTIFIC_REPORT/TV01C_EXECUTIVE_REPORT.md",
+    "13_AGENT_HANDOFF/HANDOFF.md",
+    "13_AGENT_HANDOFF/claude_coordination_package.json",
+    "README.md"
+  ]
+}

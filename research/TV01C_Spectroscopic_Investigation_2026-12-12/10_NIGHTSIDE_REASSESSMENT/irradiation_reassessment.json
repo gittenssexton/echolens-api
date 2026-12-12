@@ -1,0 +1,38 @@
+{
+  "principle": "At fixed Gaia distance and measured bolometric flux the luminosity is set by photometry, not by spectroscopic Teff. A Teff revision at fixed L changes the inferred radius (R \u221d Teff^-2) but not irradiation or equilibrium temperature.",
+  "rows": [
+    {
+      "case": "TIC luminosity",
+      "signal": "A",
+      "L_lsun": 0.0979,
+      "a_au": 0.0363,
+      "S_earth_units": 74.3,
+      "Teq_K_A0_full_redistribution": 817.0
+    },
+    {
+      "case": "TIC luminosity",
+      "signal": "B",
+      "L_lsun": 0.0979,
+      "a_au": 0.08365,
+      "S_earth_units": 14.0,
+      "Teq_K_A0_full_redistribution": 538.0
+    },
+    {
+      "case": "TRES Teff with TIC radius (inconsistent with fixed flux; upper bracket)",
+      "signal": "A",
+      "L_lsun": 0.1235,
+      "a_au": 0.0363,
+      "S_earth_units": 93.7,
+      "Teq_K_A0_full_redistribution": 866.0
+    },
+    {
+      "case": "TRES Teff with TIC radius (inconsistent with fixed flux; upper bracket)",
+      "signal": "B",
+      "L_lsun": 0.1235,
+      "a_au": 0.08365,
+      "S_earth_units": 17.6,
+      "Teq_K_A0_full_redistribution": 570.0
+    }
+  ],
+  "nightside_threshold_dependence": "The Nov-20 nightside thresholds were expressed relative to the measured TESS count rate and the observed Gaia XP spectrum at 35.62 pc; they do not depend on Teff or log g. A revised stellar radius changes only conditional planet radii/projected geometry. No recalculation is warranted."
+}

@@ -1,0 +1,23 @@
+parameter,value,uncertainty,source,provenance
+Teff [K],4010.0,121.0,TIC v8.1 via SPOC S32 FITS header,PRIMARY_VERIFIED (error ECHOLENS_REPORTED)
+Teff [K],4250.0,125.0,TRES SPC 2026-12-07,HANDSHAKE_REPORTED
+Teff [K],~4000,,LAMOST MRS (2018) summary,ECHOLENS_REPORTED
+log g [cgs],4.61407995,0.114,TIC v8.1 via SPOC S32 FITS header,PRIMARY_VERIFIED (error ECHOLENS_REPORTED)
+log g [cgs],3.5,0.25,TRES SPC 2026-12-07,HANDSHAKE_REPORTED
+log g [cgs],4.632,,"derived from preprint M,R",DERIVED
+[M/H] [dex],,,TIC v8.1 (null in header),PRIMARY_VERIFIED
+[M/H] [dex],0.0,0.25,TRES SPC 2026-12-07,HANDSHAKE_REPORTED
+Radius [Rsun],0.64813298,0.065,TIC v8.1 via SPOC S32 FITS header,PRIMARY_VERIFIED (error ECHOLENS_REPORTED)
+Radius [Rsun],0.623,0.019,Rabtsevich preprint (empirical),PREPRINT_REPORTED
+Mass [Msun],0.63,0.081,TIC v8.1,ECHOLENS_REPORTED
+Mass [Msun],0.606,0.015,Rabtsevich preprint (empirical),PREPRINT_REPORTED
+Luminosity [Lsun],0.0979,,derived R^2 (T/Tsun)^4 from TIC,DERIVED
+Parallax [mas],28.075,0.0176,Gaia DR3,ECHOLENS_REPORTED
+Distance [pc],35.619,,1/parallax (fractional error 0.06%),DERIVED
+Tmag,9.68169975,,TIC v8.1 via SPOC S32 FITS header,PRIMARY_VERIFIED
+vsini [km/s],2.0,2.0,TRES SPC 2026-12-07,HANDSHAKE_REPORTED
+RV [km/s],11.556,,TRES 2026-12-07 (uncertainty not reported),HANDSHAKE_REPORTED
+RUWE,1.2143,,Gaia DR3,ECHOLENS_REPORTED
+Spectral type,K6,,SIMBAD (quality D),ECHOLENS_REPORTED
+Spectral type,dM1,,"LAMOST LRS 2014 automatic, low S/N",ECHOLENS_REPORTED
+Spectral type,Late K dwarf,,TRES 2026-12-07 preliminary,HANDSHAKE_REPORTED

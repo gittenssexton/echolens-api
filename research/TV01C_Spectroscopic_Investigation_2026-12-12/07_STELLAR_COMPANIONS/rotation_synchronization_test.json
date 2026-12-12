@@ -1,0 +1,32 @@
+{
+  "assumption": "tidally synchronized, aligned rotation (i ~ 90 deg for an eclipsing/transiting configuration); vsini from TRES is HANDSHAKE_REPORTED and unverified",
+  "tres_vsini": 2.0,
+  "tres_vsini_err": 2.0,
+  "cases": [
+    {
+      "signal": "A",
+      "radius_source": "TIC",
+      "v_eq_sync_km_s": 10.3,
+      "deficit_sigma_vs_tres": 4.15
+    },
+    {
+      "signal": "A",
+      "radius_source": "preprint",
+      "v_eq_sync_km_s": 9.9,
+      "deficit_sigma_vs_tres": 3.95
+    },
+    {
+      "signal": "B",
+      "radius_source": "TIC",
+      "v_eq_sync_km_s": 2.95,
+      "deficit_sigma_vs_tres": 0.47
+    },
+    {
+      "signal": "B",
+      "radius_source": "preprint",
+      "v_eq_sync_km_s": 2.83,
+      "deficit_sigma_vs_tres": 0.42
+    }
+  ],
+  "caveat": "TRES resolving power (~44,000) gives an instrumental width of ~6.8 km/s FWHM; vsini values below ~3-4 km/s are generally upper-limit-like. A ~10 km/s synchronized rotator would however be measurably broadened. Synchronization applies only if the 3.18-d signal were a stellar-mass companion orbiting THIS star."
+}

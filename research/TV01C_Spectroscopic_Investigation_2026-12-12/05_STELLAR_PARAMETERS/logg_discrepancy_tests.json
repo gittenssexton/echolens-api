@@ -1,0 +1,307 @@
+{
+  "tension_vs_TIC_sigma": 4.05465948308725,
+  "tension_vs_preprint_sigma": 4.526256632839939,
+  "observed_luminosity_lsun": 0.09785892545218765,
+  "observed_luminosity_err_lsun": 0.022907946651428285,
+  "logg_radius_luminosity_grid": [
+    {
+      "mass": 0.5,
+      "logg": 3.25,
+      "radius_rsun": 2.777,
+      "lum_lsun": 2.2661,
+      "lum_ratio_to_observed": 23.16,
+      "bolometric_dmag_brighter": 3.41,
+      "tess_band_dmag_brighter_blackbody": 3.44
+    },
+    {
+      "mass": 0.5,
+      "logg": 3.5,
+      "radius_rsun": 2.082,
+      "lum_lsun": 1.2743,
+      "lum_ratio_to_observed": 13.02,
+      "bolometric_dmag_brighter": 2.79,
+      "tess_band_dmag_brighter_blackbody": 2.82
+    },
+    {
+      "mass": 0.5,
+      "logg": 3.75,
+      "radius_rsun": 1.561,
+      "lum_lsun": 0.7166,
+      "lum_ratio_to_observed": 7.32,
+      "bolometric_dmag_brighter": 2.16,
+      "tess_band_dmag_brighter_blackbody": 2.19
+    },
+    {
+      "mass": 0.606,
+      "logg": 3.25,
+      "radius_rsun": 3.057,
+      "lum_lsun": 2.7466,
+      "lum_ratio_to_observed": 28.07,
+      "bolometric_dmag_brighter": 3.62,
+      "tess_band_dmag_brighter_blackbody": 3.65
+    },
+    {
+      "mass": 0.606,
+      "logg": 3.5,
+      "radius_rsun": 2.292,
+      "lum_lsun": 1.5445,
+      "lum_ratio_to_observed": 15.78,
+      "bolometric_dmag_brighter": 3.0,
+      "tess_band_dmag_brighter_blackbody": 3.02
+    },
+    {
+      "mass": 0.606,
+      "logg": 3.75,
+      "radius_rsun": 1.719,
+      "lum_lsun": 0.8685,
+      "lum_ratio_to_observed": 8.88,
+      "bolometric_dmag_brighter": 2.37,
+      "tess_band_dmag_brighter_blackbody": 2.4
+    },
+    {
+      "mass": 0.63,
+      "logg": 3.25,
+      "radius_rsun": 3.117,
+      "lum_lsun": 2.8553,
+      "lum_ratio_to_observed": 29.18,
+      "bolometric_dmag_brighter": 3.66,
+      "tess_band_dmag_brighter_blackbody": 3.69
+    },
+    {
+      "mass": 0.63,
+      "logg": 3.5,
+      "radius_rsun": 2.337,
+      "lum_lsun": 1.6057,
+      "lum_ratio_to_observed": 16.41,
+      "bolometric_dmag_brighter": 3.04,
+      "tess_band_dmag_brighter_blackbody": 3.07
+    },
+    {
+      "mass": 0.63,
+      "logg": 3.75,
+      "radius_rsun": 1.753,
+      "lum_lsun": 0.9029,
+      "lum_ratio_to_observed": 9.23,
+      "bolometric_dmag_brighter": 2.41,
+      "tess_band_dmag_brighter_blackbody": 2.44
+    },
+    {
+      "mass": 0.8,
+      "logg": 3.25,
+      "radius_rsun": 3.512,
+      "lum_lsun": 3.6258,
+      "lum_ratio_to_observed": 37.05,
+      "bolometric_dmag_brighter": 3.92,
+      "tess_band_dmag_brighter_blackbody": 3.95
+    },
+    {
+      "mass": 0.8,
+      "logg": 3.5,
+      "radius_rsun": 2.634,
+      "lum_lsun": 2.039,
+      "lum_ratio_to_observed": 20.84,
+      "bolometric_dmag_brighter": 3.3,
+      "tess_band_dmag_brighter_blackbody": 3.33
+    },
+    {
+      "mass": 0.8,
+      "logg": 3.75,
+      "radius_rsun": 1.975,
+      "lum_lsun": 1.1466,
+      "lum_ratio_to_observed": 11.72,
+      "bolometric_dmag_brighter": 2.67,
+      "tess_band_dmag_brighter_blackbody": 2.7
+    },
+    {
+      "mass": 1.0,
+      "logg": 3.25,
+      "radius_rsun": 3.927,
+      "lum_lsun": 4.5323,
+      "lum_ratio_to_observed": 46.31,
+      "bolometric_dmag_brighter": 4.16,
+      "tess_band_dmag_brighter_blackbody": 4.19
+    },
+    {
+      "mass": 1.0,
+      "logg": 3.5,
+      "radius_rsun": 2.945,
+      "lum_lsun": 2.5487,
+      "lum_ratio_to_observed": 26.04,
+      "bolometric_dmag_brighter": 3.54,
+      "tess_band_dmag_brighter_blackbody": 3.57
+    },
+    {
+      "mass": 1.0,
+      "logg": 3.75,
+      "radius_rsun": 2.208,
+      "lum_lsun": 1.4332,
+      "lum_ratio_to_observed": 14.65,
+      "bolometric_dmag_brighter": 2.91,
+      "tess_band_dmag_brighter_blackbody": 2.94
+    },
+    {
+      "mass": 1.2,
+      "logg": 3.25,
+      "radius_rsun": 4.302,
+      "lum_lsun": 5.4388,
+      "lum_ratio_to_observed": 55.58,
+      "bolometric_dmag_brighter": 4.36,
+      "tess_band_dmag_brighter_blackbody": 4.39
+    },
+    {
+      "mass": 1.2,
+      "logg": 3.5,
+      "radius_rsun": 3.226,
+      "lum_lsun": 3.0584,
+      "lum_ratio_to_observed": 31.25,
+      "bolometric_dmag_brighter": 3.74,
+      "tess_band_dmag_brighter_blackbody": 3.77
+    },
+    {
+      "mass": 1.2,
+      "logg": 3.75,
+      "radius_rsun": 2.419,
+      "lum_lsun": 1.7199,
+      "lum_ratio_to_observed": 17.58,
+      "bolometric_dmag_brighter": 3.11,
+      "tess_band_dmag_brighter_blackbody": 3.14
+    },
+    {
+      "mass": 1.5,
+      "logg": 3.25,
+      "radius_rsun": 4.809,
+      "lum_lsun": 6.7984,
+      "lum_ratio_to_observed": 69.47,
+      "bolometric_dmag_brighter": 4.6,
+      "tess_band_dmag_brighter_blackbody": 4.63
+    },
+    {
+      "mass": 1.5,
+      "logg": 3.5,
+      "radius_rsun": 3.606,
+      "lum_lsun": 3.823,
+      "lum_ratio_to_observed": 39.07,
+      "bolometric_dmag_brighter": 3.98,
+      "tess_band_dmag_brighter_blackbody": 4.01
+    },
+    {
+      "mass": 1.5,
+      "logg": 3.75,
+      "radius_rsun": 2.704,
+      "lum_lsun": 2.1499,
+      "lum_ratio_to_observed": 21.97,
+      "bolometric_dmag_brighter": 3.35,
+      "tess_band_dmag_brighter_blackbody": 3.38
+    }
+  ],
+  "radius_at_TRES_teff_fixed_luminosity_rsun": 0.5769989277064637,
+  "logg_implied_at_TRES_teff_fixed_luminosity": {
+    "0.55": 4.656080304727135,
+    "0.606": 4.698190239399178,
+    "0.63": 4.715058164686473,
+    "0.7": 4.760815655247149
+  },
+  "parallax_distance_modulus_err_mag": 0.0013612792308988835,
+  "ms_lifetime_gyr_scaling": {
+    "0.606": 34.97989001205682,
+    "0.63": 31.743048039743616
+  },
+  "transit_duration_density": [
+    {
+      "signal": "A",
+      "scenario": "dwarf_TIC",
+      "mass": 0.63,
+      "radius": 0.648,
+      "rho_solar": 2.3139,
+      "a_over_rstar": 12.04,
+      "T14_max_b0_h": 2.063,
+      "observed_T14_h": 1.87,
+      "impact_parameter_required": 0.43,
+      "geometric_fraction_with_b_ge_required": 0.5785
+    },
+    {
+      "signal": "A",
+      "scenario": "dwarf_preprint",
+      "mass": 0.606,
+      "radius": 0.623,
+      "rho_solar": 2.5062,
+      "a_over_rstar": 12.37,
+      "T14_max_b0_h": 2.008,
+      "observed_T14_h": 1.87,
+      "impact_parameter_required": 0.372,
+      "geometric_fraction_with_b_ge_required": 0.6357
+    },
+    {
+      "signal": "A",
+      "scenario": "logg3.5_M0.63",
+      "mass": 0.63,
+      "radius": 2.337,
+      "rho_solar": 0.0493,
+      "a_over_rstar": 3.34,
+      "T14_max_b0_h": 7.55,
+      "observed_T14_h": 1.87,
+      "impact_parameter_required": 0.988,
+      "geometric_fraction_with_b_ge_required": 0.0321
+    },
+    {
+      "signal": "A",
+      "scenario": "logg3.5_M1.0",
+      "mass": 1.0,
+      "radius": 2.945,
+      "rho_solar": 0.0392,
+      "a_over_rstar": 3.09,
+      "T14_max_b0_h": 8.177,
+      "observed_T14_h": 1.87,
+      "impact_parameter_required": 0.992,
+      "geometric_fraction_with_b_ge_required": 0.0275
+    },
+    {
+      "signal": "B",
+      "scenario": "dwarf_TIC",
+      "mass": 0.63,
+      "radius": 0.648,
+      "rho_solar": 2.3139,
+      "a_over_rstar": 27.75,
+      "T14_max_b0_h": 3.163,
+      "observed_T14_h": 1.6581,
+      "impact_parameter_required": 0.879,
+      "geometric_fraction_with_b_ge_required": 0.1485
+    },
+    {
+      "signal": "B",
+      "scenario": "dwarf_preprint",
+      "mass": 0.606,
+      "radius": 0.623,
+      "rho_solar": 2.5062,
+      "a_over_rstar": 28.5,
+      "T14_max_b0_h": 3.08,
+      "observed_T14_h": 1.6581,
+      "impact_parameter_required": 0.87,
+      "geometric_fraction_with_b_ge_required": 0.1573
+    },
+    {
+      "signal": "B",
+      "scenario": "logg3.5_M0.63",
+      "mass": 0.63,
+      "radius": 2.337,
+      "rho_solar": 0.0493,
+      "a_over_rstar": 7.7,
+      "T14_max_b0_h": 11.438,
+      "observed_T14_h": 1.6581,
+      "impact_parameter_required": 1.021,
+      "geometric_fraction_with_b_ge_required": 0.0106
+    },
+    {
+      "signal": "B",
+      "scenario": "logg3.5_M1.0",
+      "mass": 1.0,
+      "radius": 2.945,
+      "rho_solar": 0.0392,
+      "a_over_rstar": 7.13,
+      "T14_max_b0_h": 12.36,
+      "observed_T14_h": 1.6581,
+      "impact_parameter_required": 1.022,
+      "geometric_fraction_with_b_ge_required": 0.0091
+    }
+  ]
+}

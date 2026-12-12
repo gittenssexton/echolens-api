@@ -1,0 +1,11 @@
+scenario,r_star,m_star,signal,depth_ppm,rp_earth_undiluted,rp_err_from_depth_only,a_au,note
+TIC v8.1,0.648,0.63,A,416.0,1.44,0.06,0.0363,lower limit if diluted by other light; conditional on host = TIC 4206066
+TIC v8.1,0.648,0.63,B,1016.0,2.25,0.21,0.08365,lower limit if diluted by other light; conditional on host = TIC 4206066
+Preprint empirical,0.623,0.606,A,416.0,1.39,0.06,0.03583,lower limit if diluted by other light; conditional on host = TIC 4206066
+Preprint empirical,0.623,0.606,B,1016.0,2.17,0.2,0.08257,lower limit if diluted by other light; conditional on host = TIC 4206066
+TRES Teff at fixed observed L,0.577,0.63,A,416.0,1.28,0.05,0.0363,lower limit if diluted by other light; conditional on host = TIC 4206066
+TRES Teff at fixed observed L,0.577,0.63,B,1016.0,2.01,0.19,0.08365,lower limit if diluted by other light; conditional on host = TIC 4206066
+"TRES logg 3.5, M=0.63 (hypothetical)",2.337,0.63,A,416.0,5.2,0.22,0.0363,lower limit if diluted by other light; conditional on host = TIC 4206066
+"TRES logg 3.5, M=0.63 (hypothetical)",2.337,0.63,B,1016.0,8.13,0.76,0.08365,lower limit if diluted by other light; conditional on host = TIC 4206066
+"TRES logg 3.5, M=1.0 (hypothetical)",2.945,1.0,A,416.0,6.55,0.28,0.04235,lower limit if diluted by other light; conditional on host = TIC 4206066
+"TRES logg 3.5, M=1.0 (hypothetical)",2.945,1.0,B,1016.0,10.24,0.96,0.09757,lower limit if diluted by other light; conditional on host = TIC 4206066

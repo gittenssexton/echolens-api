@@ -1,0 +1,31 @@
+{
+  "registry": "TV01-C source and access registry",
+  "compiled_utc": "2026-12-12",
+  "environment_note": "Cloud container with a host allowlist. Astronomy archives other than MAST's AWS S3 mirror were not reachable. Every failure below is an access limitation of this environment, not evidence about the target.",
+  "sources": [
+    {"name": "ExoFOP-TESS target page TIC 4206066", "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=4206066", "status": "UNREACHABLE", "evidence": "container proxy HTTP 403 (host not allowlisted); web-fetch tool getaddrinfo ENOTFOUND for target.php, edit_obsnotes.php and &json"},
+    {"name": "ExoFOP observing notes", "url": "https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=4206066", "status": "UNREACHABLE", "evidence": "as above"},
+    {"name": "MAST portal / API", "url": "https://mast.stsci.edu/", "status": "UNREACHABLE", "evidence": "proxy 403"},
+    {"name": "MAST TESS public data on AWS S3 (official mirror)", "url": "https://stpubdata.s3.amazonaws.com/tess/public/", "status": "REACHABLE",
+     "results": {
+       "tid/s0032/.../4206066": ["tess2020324010417-s0032-0000000004206066-0200-s_lc.fits (1,903,680 B, ETag/MD5 2402fe09805e7329cd29d26e0e5e0660, SHA-256 764dad34b3bbd467eef973a1d09f640a97321824e6739ac6a0c69cf40c31b0e7, LastModified 2021-01-26)", "tess2020324010417-s0032-0000000004206066-0200-s_tp.fits (45,889,920 B, ETag 8f5d1ecba6d899f01cced51fdf72ce87)"],
+       "tid/s0006, s0098": "no target-specific SPOC 2-min products (expected; earlier analyses used FFI/QLP/TESS-SPOC products)",
+       "tid/s0110/": "prefix empty (KeyCount 0) on 2026-12-12 — no Sector 110 SPOC 2-min target products on the S3 mirror"},
+     "caveat": "S3 mirror can lag the MAST portal; absence here is not proof of absence at MAST."},
+    {"name": "Gaia archive (ESA)", "url": "https://gea.esac.esa.int/archive/", "status": "UNREACHABLE", "evidence": "proxy 403"},
+    {"name": "SIMBAD", "url": "https://simbad.u-strasbg.fr/", "status": "UNREACHABLE", "evidence": "proxy 403"},
+    {"name": "VizieR", "url": "https://vizier.cds.unistra.fr/", "status": "UNREACHABLE", "evidence": "proxy 403"},
+    {"name": "Zenodo (preprint, protocol)", "url": "https://doi.org/10.5281/zenodo.22967456", "status": "UNREACHABLE", "evidence": "proxy 403 for zenodo.org; values taken from EchoLens Nov-20 reports"},
+    {"name": "HERESY investigation", "url": "https://www.heresylab.space/tic-4206066", "status": "UNREACHABLE", "evidence": "proxy 403"},
+    {"name": "Web search (general)", "status": "PERFORMED", "queries": ["TIC 4206066 TRES spectrum", "TOI-7930 TIC 4206066 StKM 1-561 December 2026"], "result": "No public TRES spectrum, TRES RV, or independent mention of the Dec-7 TRES observation found."},
+    {"name": "EchoLens Google Drive", "status": "REACHABLE (connector)",
+     "documents_read": [
+       {"title": "EchoLens_TIC4206066_Scientific_Report.md", "id": "1zqx9kcaWawWTvfx9Cytxw028vOIidgzM", "date": "2026-11-20"},
+       {"title": "EchoLens_Nightside_Research_Report.md", "id": "18g8R-qF2KWs8ou51YdhgubgMczie4drf", "date": "2026-11-20"},
+       {"title": "EchoLens_November12_Source_Verdict.md", "id": "10kBsKf_wQMVCSrYoMNATDARV-KvDQlO3", "date": "2026-11-20"}],
+     "not_accessible": [
+       {"title": "EchoLens_TIC4206066_Research_Package.zip", "id": "1bosqtLFsP4HOieTEN_33TvR89NK2YRGY", "reason": "20.9 MB binary; connector returns base64 inline — impractical; contains LAMOST FITS/RVs and the 'adjacent spectroscopy report'"},
+       {"title": "EchoLens_TIC4206066_Original_Observations_Part_1/2.zip", "reason": "74 MB each"}],
+     "not_found": ["December 5 Claude agent handshake (no Drive file matched title/full-text searches for TIC 4206066 / TOI 7930 / Sector 110 / TRES after 2026-11-21)", "TV01-B proposed amendments document (only 'TV01-B — TIC 4206066 Independent Replication Protocol v0.1', 2026-10-12, located; not modified)"]}
+  ]
+}
