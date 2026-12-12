@@ -1,0 +1,19 @@
+// EchoLens API on Cloudflare Workers (replaces the Render uvicorn service).
+// Build the assets first:
+//   pip install -r requirements.txt
+//   python -m scripts.import_gaia && python -m scripts.export_worker_assets
+// then: npx wrangler deploy
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "echolens-api",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "worker/public",
+    "binding": "ASSETS",
+    // Every request goes through the Worker; the registry files are never served raw.
+    "run_worker_first": true
+  },
+  "observability": { "enabled": true }
+}
